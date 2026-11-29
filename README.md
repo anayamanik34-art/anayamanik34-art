@@ -12,6 +12,10 @@ Based in Australia · SQL · Python (pandas) · DuckDB · Excel · Power BI · T
 | [**ReviewBench**](https://github.com/anayamanik34-art/reviewbench-ai-evaluation) | Deterministic CLI for validating and rendering evidence-based AI code evaluations | Python, pytest |
 | [**SellerIQ**](https://github.com/anayamanik34-art/selleriq) | Profit intelligence for Etsy sellers | JavaScript |
 
+## 💼 Products
+
+**[Eksoch Analytics Suite — Local Edition (Beta)](https://eksochanalytics.gumroad.com/l/ndwnu)**: five local-first Python workspaces for online sellers, freelancers, job seekers, small businesses and agencies, covering sales and margin analysis, invoicing, cash-flow estimates, job-application tracking and agency management.
+
 ## 🛠️ Small-business tools (Eksoch)
 [Inventory Manager](https://github.com/anayamanik34-art/inventory-manager) ·
 [Invoice Maker](https://github.com/anayamanik34-art/invoice-maker) ·
