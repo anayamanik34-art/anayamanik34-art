@@ -11,6 +11,7 @@ Based in Australia · SQL · Python (pandas) · DuckDB · Excel · Power BI · T
 | [**QueueKit**](https://github.com/anayamanik34-art/queuekit-reliability-api) | Compact SQLite-backed job-queue API with idempotency, atomic claims and bounded retries | Python, SQLite, pytest |
 | [**ReviewBench**](https://github.com/anayamanik34-art/reviewbench-ai-evaluation) | Deterministic CLI for validating and rendering evidence-based AI code evaluations | Python, pytest |
 | [**SellerIQ**](https://github.com/anayamanik34-art/selleriq) | Profit intelligence for Etsy sellers | JavaScript |
+| [**My Little Railway**](https://my-little-railway.netlify.app) | Playful train-design app for kids: build trains from parts, colour and print them, explore a 3D railway and take on build missions. Installable and works offline | JavaScript, Three.js, PWA |
 
 ## 💼 Products
 
