@@ -15,6 +15,12 @@ I turn messy data into clear, dependable answers. My projects focus on careful v
 | [SellerIQ](https://github.com/anayamanik34-art/selleriq) | Browser-based Etsy profit analysis, product insights, and pricing tools. |
 | [My Little Railway](https://my-little-railway.netlify.app) | Installable train-design app for kids, with a 3D railway and build missions. |
 
+## SQL & database engineering
+
+- [Global Retail Database Analysis](https://github.com/anayamanik34-art/global-retail-database-analysis) — PostgreSQL joins, CTEs, window functions, and subqueries on fictional global retail data.
+- [E-commerce Database Management](https://github.com/anayamanik34-art/ecommerce-database-management) — normalized schema, relationships, constraints, sample data, and queries.
+- [Automated SQL Reporting System](https://github.com/anayamanik34-art/automated-sql-reporting-system) — PostgreSQL reporting with a Python CSV/Markdown exporter and scheduled GitHub Actions workflow.
+
 ## Small-business tools
 
 I also make practical tools for independent sellers and small businesses:
