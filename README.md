@@ -27,6 +27,12 @@ I turn messy data into clear, dependable answers. My projects focus on careful v
 - [Customer Segmentation](https://github.com/anayamanik34-art/customer-segmentation) — standardized behavior features, K-means clustering, and segment profiles using synthetic customer data.
 - [Financial Risk & Fraud Detection](https://github.com/anayamanik34-art/financial-risk-fraud-detection) — Isolation Forest anomaly scoring and evaluation against fictional labels.
 
+## Business intelligence & dashboards
+
+- [Executive Business Intelligence Dashboard](https://github.com/anayamanik34-art/executive-business-intelligence-dashboard) — Power BI data model, DAX measures, and executive KPI dashboard plan.
+- [Global Sales Performance Dashboard](https://github.com/anayamanik34-art/global-sales-performance-dashboard) — Tableau sample data, calculated fields, and interactive dashboard guide.
+- [Marketing Campaign Intelligence](https://github.com/anayamanik34-art/marketing-campaign-intelligence) — Excel Power Query preparation, Power BI measures, and campaign KPI analysis.
+
 ## Small-business tools
 
 I also make practical tools for independent sellers and small businesses:
