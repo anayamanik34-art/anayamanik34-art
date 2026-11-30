@@ -21,6 +21,12 @@ I turn messy data into clear, dependable answers. My projects focus on careful v
 - [E-commerce Database Management](https://github.com/anayamanik34-art/ecommerce-database-management) — normalized schema, relationships, constraints, sample data, and queries.
 - [Automated SQL Reporting System](https://github.com/anayamanik34-art/automated-sql-reporting-system) — PostgreSQL reporting with a Python CSV/Markdown exporter and scheduled GitHub Actions workflow.
 
+## Python & data science
+
+- [Global Economic Data Analysis](https://github.com/anayamanik34-art/global-economic-data-analysis) — pandas and NumPy summaries, growth trends, percentiles, and correlations using clearly labeled synthetic indicators.
+- [Customer Segmentation](https://github.com/anayamanik34-art/customer-segmentation) — standardized behavior features, K-means clustering, and segment profiles using synthetic customer data.
+- [Financial Risk & Fraud Detection](https://github.com/anayamanik34-art/financial-risk-fraud-detection) — Isolation Forest anomaly scoring and evaluation against fictional labels.
+
 ## Small-business tools
 
 I also make practical tools for independent sellers and small businesses:
