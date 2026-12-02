@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Pawan Deep Kaur — Eksoch Analytics</title>
+  <desc id="desc">A navy and teal analytics banner with an abstract data chart motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.58" stop-color="#102A43"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#DDF8F2" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <circle cx="1090" cy="42" r="170" fill="#5EEAD4" opacity=".06"/>
+  <circle cx="1030" cy="272" r="150" fill="#93C5FD" opacity=".05"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="74" y="91" fill="#99F6E4" font-size="16" font-weight="700" letter-spacing="3">EKSOCH ANALYTICS · DATA · SQL · PYTHON · BI</text>
+    <text x="70" y="166" fill="#F8FAFC" font-size="47" font-weight="700" letter-spacing="-1">PAWAN DEEP KAUR</text>
+    <text x="74" y="211" fill="#D1E7F5" font-size="21">Clear analysis. Reliable data. Better decisions.</text>
+  </g>
+  <g transform="translate(770 51)">
+    <path d="M0 183H342" stroke="#DDF8F2" stroke-opacity=".23" stroke-width="2"/>
+    <path d="M0 18V183" stroke="#DDF8F2" stroke-opacity=".23" stroke-width="2"/>
+    <rect x="28" y="117" width="32" height="66" rx="6" fill="#5EEAD4" opacity=".78"/>
+    <rect x="83" y="91" width="32" height="92" rx="6" fill="#5EEAD4" opacity=".86"/>
+    <rect x="138" y="67" width="32" height="116" rx="6" fill="#5EEAD4" opacity=".94"/>
+    <rect x="193" y="37" width="32" height="146" rx="6" fill="#5EEAD4"/>
+    <path d="M17 102L91 74L145 84L211 36L280 48L326 15" fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#E0F2FE" stroke="#0F766E" stroke-width="4">
+      <circle cx="17" cy="102" r="7"/><circle cx="91" cy="74" r="7"/><circle cx="145" cy="84" r="7"/><circle cx="211" cy="36" r="7"/><circle cx="280" cy="48" r="7"/><circle cx="326" cy="15" r="7"/>
+    </g>
+  </g>
+</svg>
+
