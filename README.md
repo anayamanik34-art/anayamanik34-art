@@ -85,6 +85,7 @@ Explore Eksoch Analytics products and creative work:
 - [Payhip shop](https://payhip.com/eksochanalytics)
 - [Facebook page](https://www.facebook.com/eksochanalytics)
 - [Instagram](https://www.instagram.com/ad_tools/)
+- [TikTok](https://www.tiktok.com/@kaurpammu8)
 
 ## Connect
 
@@ -93,6 +94,7 @@ Explore Eksoch Analytics products and creative work:
   <a href="https://www.linkedin.com/in/pawan-deep-kaur-007887414"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://eksochanalytics.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
+
 
 
 
